@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Portfolio | Skills</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <strong>Ethan N. So</strong>
+        <span>Computer Engineering Student</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="skills.html">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Skills</h1>
+
+      <div class="section grid">
+
+        <!-- LANGUAGES -->
+        <div class="card">
+          <h2>Programming Languages</h2>
+
+          <div class="skill-grid">
+            <div class="skill-box">
+              <h3>Python</h3>
+              <span>3 years</span>
+            </div>
+
+            <div class="skill-box">
+              <h3>Java</h3>
+              <span>4 years</span>
+            </div>
+
+            <div class="skill-box">
+              <h3>C#</h3>
+              <span>4 year</span>
+            </div>
+
+            <div class="skill-box">
+              <h3>C++</h3>
+              <span>3 months</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="card">
+          <h2>Tools & Technologies</h2>
+
+          <div class="badges">
+            <div class="badge">Git & GitHub</div>
+            <div class="badge">VS Code</div>
+            <div class="badge">Unity</div>
+            <div class="badge">Blender (3D modeling)</div>
+            <div class="badge">CAD</div>
+            <div class="badge">3D Printing (NYU MakerSpace)</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer">© <span id="year"></span> Ethan N. So</div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

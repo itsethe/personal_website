@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Portfolio | Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <strong>Ethan N. So</strong><span>Computer Engineering Student</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Projects</h1>
+      <p>Here are a few projects I've built. Add screenshots and links as you go.</p>
+
+      <div class="section grid">
+
+        <!-- PROJECT 1 -->
+        <div class="card">
+          <div class="item-title">
+            <h2>Algebra Practice Program</h2>
+            <div class="meta">Java • Feb 2024 – Dec 2024</div>
+          </div>
+          <ul class="list">
+            <li>Developed an interactive Java application that generates Algebra II questions across multiple topics.</li>
+            <li>Stored user accounts, scores, and question history using file I/O.</li>
+            <li>Designed a user-friendly GUI for program interaction.</li>
+          </ul>
+          
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="card">
+          <div class="item-title">
+            <h2>Safeguarding Bee Health and Ecosystem Project - InspiritAI</h2>
+            <div class="meta">Python July 2024 - Aug 2024</div>
+          </div>
+          <ul class="list">
+            <li>Developed a Convolutional Neural Network (CNN) in Python to classify healthy vs. unhealthy bees using data augmentation and transfer learning (VGG16).</li>
+            <li>Applied AI image recognition on a collection of bee image data to detect healthy and unhealthy patterns, achieving 97% classification accuracy.</li>
+          </ul>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="card">
+          <div class="item-title">
+            <h2>Data Science Project - Hack the Hood</h2>
+            <div class="meta">Python • June 2024 - July 2024</div>
+          </div>
+          <ul class="list">
+           <li>Used Python  (Pandas, Matplotlib) to analyze and visualize a dataset of 2024's most streamed songs across Youtube, Spotify, and Tiktok using graphs and pie charts.</li>
+           <li>Identified differences in platform popularity by evaluating stream counts, artists and engagement trends.</li>
+          </ul>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="card">
+          <div class="item-title">
+            <h2>MotionLink</h2>
+            <div class="meta">C++ • Oct 2025 - Nov 2025</div>
+          </div>
+          <ul class="list">
+            <li>Built a wireless control system with C++ that processed data from 6 sensors that converted hand motion into robotic commands.</li>
+            <li>Presented and demonstrated the final product (MotionLink) to ~400 attendees, explaining system design, functionality, and possible real-world usage for individuals with disabilities.</li>
+          </ul>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer">© <span id="year"></span> Ethan N. So</div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

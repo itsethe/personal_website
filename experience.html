@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Portfolio | Experience</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <strong>Ethan N. So</strong><span>Computer Engineering Student</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a class="active" href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Experience</h1>
+
+      <div class="card" style="margin-top:12px;">
+        <div class="item-title">
+          <h2>Teaching Assistant</h2>
+          <div class="meta">The Coder School • San Francisco, CA • June 2024 - July 2024</div>
+        </div>
+        <ul class="list">
+          <li>Taught lessons in 3D modeling/Python to classes of ~30 students.</li>
+          <li>Designed project-based lessons, including 3D modeling such as a donut and coding a Snake game.</li>
+          <li>Guided students through debugging their code, resulting in 100% completion and understanding.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top:12px;">
+        <div class="item-title">
+          <h2>Caleb Duarte Artist Apprentice</h2>
+          <div class="meta">Stuart Hall High School • San Francisco, CA • Feb 2024 - April 2024</div>
+        </div>
+        <ul class="list">
+          <li>Explored themes of human migration and shelter through sculptural and performance art.</li>
+          <li>Collaborated in teams of 6 to create different house models to express social and cultural narratives.</li>
+          <li>Exhibited artwork to 200+ visitors during school open house, showcasing the art program and answering visitors' questions.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <div class="footer">© <span id="year"></span> Ethan N. So</div>
+  </main>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

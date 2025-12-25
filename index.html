@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <strong>Ethan N. So</strong>
+        <span>Computer Engineering Student</span>
+      </a>
+
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+
+      <!-- LEFT: INTRO TEXT -->
+      <div class="card">
+        <h1>Hi, I’m Ethan Nicholas So</h1>
+        <p>
+          I am Ethan So, a first-year computer engineering student at NYU Tandon School of Engineering. My expeirence includes creating projects in Java, C#, and Python. Projects I have been a part of includes serving as a data scientist, where I explored data collection, analysis and visualization techniques.
+        </p>
+
+        <div class="badges">
+          <div class="badge">📍 Brooklyn, New York</div>
+          <div class="badge">🎓 Class of 2029</div>
+          <div class="badge">Computer Engineering</div>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn primary" href="projects.html">View Projects</a>
+          <a class="btn" href="mailto:76ethanso@gmail.com">Email Me</a>
+          <a class="btn" href="https://www.linkedin.com/in/ethannnsoo/" target="_blank">LinkedIn</a>
+          <a class="btn" href="https://github.com/itsethe" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: PROFILE IMAGE -->
+      <div class="card" style="display:flex; align-items:center; justify-content:center;">
+        <img 
+          src="ethan_so_image.png" 
+          alt="Ethan So" 
+          style="
+            width: 100%;
+            max-width: 260px;
+            border-radius: 18px;
+            object-fit: cover;
+            border: 1px solid rgba(255,255,255,0.15);
+          "
+        />
+      </div>
+
+    </section>
+
+    <div class="footer">© <span id="year"></span> Ethan N. So</div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
